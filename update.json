@@ -3,34 +3,27 @@
     "revokedSig":  "PAMM82P18FMNBHYKMJA0G2YGYJ31T987YD273AC2PMPRY0C3FXVDK5PPGNT0MDZRSFX1EW7QWNTVTWSGQG2EGB4P4A9M3WDHWG0FKH0",
     "app":  "EPS",
     "latest":  {
-                   "version":  "3.0.12",
-                   "build":  2026123002,
+                   "version":  "3.0.13",
+                   "build":  2026123004,
                    "date":  "2026-12-30",
                    "notes":  [
-                                 "المكتبة: زر «تحميل المكتبة الجديدة» لمن حذف مذكرات البرنامج أو وضع ملفاته مكانها، دون حذف ملفاته",
-                                 "المكتبة: الوثائق مرتبة حسب السنوات، وتحت كل سنة ميادينها الثلاثة، ووثائق الأستاذ الخاصة في الأعلى",
-                                 "الميادين والتدرج السنوي: «استيراد مجمّع» يفتح مباشرة على وثائق المكتبة، مرتبة من السنة الأولى إلى الخامسة",
-                                 "شبكة التقويم المستمر: السلوك والغياب والبدلة والمشاركة تُحسب تلقائيًا لكل ميدان",
-                                 "شبكة التقويم المستمر: أسماء المعايير والمؤشرات تظهر حسب مستوى القسم والميدان",
-                                 "تبويب جديد «تنقيط المعايير والمؤشرات»: نقطة واحدة من 0 إلى 6 لكل تلميذ (تقبل ربع النقطة)، والبرنامج يوزعها على المؤشرات ويحسب المعدل",
-                                 "لوحة المتابعة: تعديل نقاط الأفواج ليوم الحصة أو ليوم سابق، وزيادة نجوم التلاميذ أو إنقاصها من قائمة القسم",
-                                 "الشهادات: 12 موديلًا جديدًا، والشهادة المطبوعة مطابقة للمعاينة، مع اختيار الموديل والمناسبة والعبارة لشهادات النجوم",
-                                 "الأفواج: غياب التلميذ ونجومه وبدلته تبقى معه عند إعادة توزيع الأفواج",
-                                 "الهاتف: نسخة ثانية تلقائية من البيانات والوثائق، تحميها عندما تمتلئ ذاكرة الهاتف",
+                                 "إصلاح مهم: بعد «استيراد مجمّع» من المكتبة، كان الميدان الثاني (الحركات القاعدية) يرجع إلى نصوصه القديمة في السنوات الأولى والثانية والثالثة. الآن يبقى كما استوردته، ويظهر في الدفتر اليومي",
+                                 "من استورد المكتبة من قبل: يستكمل البرنامج هذا الميدان من المكتبة وحده عند أول فتح، دون إعادة الاستيراد",
+                                 "الميادين: لا يستبدل البرنامج أبدًا ما استورده الأستاذ أو كتبه، حتى لو كان عدد الحصص أقل من المخطط أو حذف حصة منها",
                                  "مهم: ثبّت هذا الإصدار على الحاسوب والهاتف معًا قبل المزامنة بينهما"
                              ],
                    "important":  false,
                    "downloads":  {
                                      "windows":  {
-                                                     "url":  "https://github.com/EPS-DZ-PROF/eps-updates/releases/download/v3.0.12/EPS-Setup.exe",
-                                                     "size":  55336960,
-                                                     "sha256":  "5971d2a4e62aa7d0a2113a4574989cc765893fcbc22a90f25401e0687eb67170",
-                                                     "signature":  "UevmyyEMXdt5514YAZOnVuXVvZ+DdVUkg6sp3wjpDNGEYB+whwnv3NMvFFKAJ8g7xOEhoe+rdOLnE0Ou/fGKFkj6vrR0nq9+Yd/bfMrUMUbBLS/tM0pJNIvxBNdG2nVaRCKWpqZgs6gy0SlrvtqxTaKIbqTo1WZIuGcXMpmY5qzmmWtVYMBnuyzfiZTeaSH7CkBk3B7y7eqL0rW/uXY6+aMl6yP2o6nfGNVX2BqL5/n2oYXoiwbz+xhNSThm0iiMSwfV3jcqXT70VQGgAoXuHIsnD4oBfGZgerZpR/NeiL0Sy8XgYPNn1Rm2jRgQqWYkzQyR4eaWBh4Ok2xB+UoImg=="
+                                                     "url":  "https://github.com/EPS-DZ-PROF/eps-updates/releases/download/v3.0.13/EPS-Setup.exe",
+                                                     "size":  55338496,
+                                                     "sha256":  "ec504de13c954c912351c0b73e58927c87d305a6370476bc586af982e720faab",
+                                                     "signature":  "RSZDAeShLJwdkS9R5jJJyM/EVDNjfP+/N2voeacFE2rgHTcNvmIQGcEqmFNZ6k4mrK316S0SSSBUCKXLQM/FI57h0i9PhNJptgU2/vr8lWLqt66HsWzfpb5+w/4hFQVA+tqygyqb35MLZtCVVh+QAXEGRC+0R2xl0fdbgeMDNMd+Bf4ulT43TgDoXM4/j4+Am8+My50aLY2oSVmuHvxaEcql0/WygSPywPEVAGjcn8v9GSfyVCEmoyDxqO1bu9HKmQ7KwoZkAqJJwbLLS45LhhlZ+2/K/9cy4BJnPj2rIrbc5scSRM+/MIeW3u0YAhGUotw1giYyoQ6pP9pR91MuwQ=="
                                                  },
                                      "android":  {
-                                                     "url":  "https://github.com/EPS-DZ-PROF/eps-updates/releases/download/v3.0.12/EPS-Platform.apk",
-                                                     "size":  39970804,
-                                                     "sha256":  "3a9f0da290bed09f306106f67925e825583b56113eca670e588013a05e0f2cdc"
+                                                     "url":  "https://github.com/EPS-DZ-PROF/eps-updates/releases/download/v3.0.13/EPS-Platform.apk",
+                                                     "size":  39974900,
+                                                     "sha256":  "dd836c73b9bdebbd7aaa05ce724c1e57775efedd5037798a5cb3599c750e6238"
                                                  }
                                  }
                },
