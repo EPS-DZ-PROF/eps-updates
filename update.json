@@ -3,27 +3,28 @@
     "revokedSig":  "PAMM82P18FMNBHYKMJA0G2YGYJ31T987YD273AC2PMPRY0C3FXVDK5PPGNT0MDZRSFX1EW7QWNTVTWSGQG2EGB4P4A9M3WDHWG0FKH0",
     "app":  "EPS",
     "latest":  {
-                   "version":  "3.0.13",
-                   "build":  2026123004,
-                   "date":  "2026-12-30",
+                   "version":  "3.0.14",
+                   "build":  2026123102,
+                   "date":  "2026-12-31",
                    "notes":  [
-                                 "إصلاح مهم: بعد «استيراد مجمّع» من المكتبة، كان الميدان الثاني (الحركات القاعدية) يرجع إلى نصوصه القديمة في السنوات الأولى والثانية والثالثة. الآن يبقى كما استوردته، ويظهر في الدفتر اليومي",
-                                 "من استورد المكتبة من قبل: يستكمل البرنامج هذا الميدان من المكتبة وحده عند أول فتح، دون إعادة الاستيراد",
-                                 "الميادين: لا يستبدل البرنامج أبدًا ما استورده الأستاذ أو كتبه، حتى لو كان عدد الحصص أقل من المخطط أو حذف حصة منها",
+                                 "الميادين تُملأ وحدها أول مرة من مذكرات المكتبة: لا حاجة إلى «استيراد مجمّع» في التثبيت الجديد. ومن بقيت ميادينه على النصوص الأصلية دون تغيير تُملأ له مرة واحدة. ما كتبه الأستاذ أو استورده أو أفرغه لا يُمسّ",
+                                 "مذكرات المكتبة: أُضيف «موقف تكويني» في آخر المرحلة التعليمية بعد الورشات (194 مذكرة): اختيار مجموعة من التلاميذ لإعادة تنفيذ الورشات قصد المعالجة وتثبيت التعلمات. يظهر في «عرض» وفي الدفتر اليومي وعند الطباعة وفي ملف Word",
+                                 "زر «عرض» في المكتبة: حُذف الشريط «جدول مراحل الحصة الوزاري المعتمد» فوق الجدول",
+                                 "من عدّل مذكرة من مذكراتنا: تظهر له المذكرة الجديدة، ونسخته المعدّلة تبقى محفوظة ولا تُحذف",
                                  "مهم: ثبّت هذا الإصدار على الحاسوب والهاتف معًا قبل المزامنة بينهما"
                              ],
                    "important":  false,
                    "downloads":  {
                                      "windows":  {
-                                                     "url":  "https://github.com/EPS-DZ-PROF/eps-updates/releases/download/v3.0.13/EPS-Setup.exe",
-                                                     "size":  55338496,
-                                                     "sha256":  "ec504de13c954c912351c0b73e58927c87d305a6370476bc586af982e720faab",
-                                                     "signature":  "RSZDAeShLJwdkS9R5jJJyM/EVDNjfP+/N2voeacFE2rgHTcNvmIQGcEqmFNZ6k4mrK316S0SSSBUCKXLQM/FI57h0i9PhNJptgU2/vr8lWLqt66HsWzfpb5+w/4hFQVA+tqygyqb35MLZtCVVh+QAXEGRC+0R2xl0fdbgeMDNMd+Bf4ulT43TgDoXM4/j4+Am8+My50aLY2oSVmuHvxaEcql0/WygSPywPEVAGjcn8v9GSfyVCEmoyDxqO1bu9HKmQ7KwoZkAqJJwbLLS45LhhlZ+2/K/9cy4BJnPj2rIrbc5scSRM+/MIeW3u0YAhGUotw1giYyoQ6pP9pR91MuwQ=="
+                                                     "url":  "https://github.com/EPS-DZ-PROF/eps-updates/releases/download/v3.0.14/EPS-Setup.exe",
+                                                     "size":  55367168,
+                                                     "sha256":  "91c26e5d7937558837c869be8522ceaec27e7debe5f13a956d9cad345702d9f2",
+                                                     "signature":  "X2t8da30E1wDx2XBmkKlxCBOvefXM1Nf59L4EIF+ovJZkWujnkZlj6yFr3GxETtOgQ56kGa059ufUZOXipt3/ANHi9MCV6VhQXEj61+h2LAj4C21d5L1EghclU0E8hkxT7l9QSuBJfwMF/rzr9MF0K/6D/WY0ow8l2sRIb+Tf4JvSuHIkYLFHZdETKN8MAHh3R5HBO96xKJbdZx1WrzNa2xdAF7q3NS2ZD1XYQiW9Wdabjd0IVTZI5vIHQo4eFifK2vM3EpAWvtDAaQZQXI+j9U9S3JFlcfgygoUh/5SgMmP75HfCPnY5cAf4lWCbA3Tar23LzANwX2keV7kNldRBA=="
                                                  },
                                      "android":  {
-                                                     "url":  "https://github.com/EPS-DZ-PROF/eps-updates/releases/download/v3.0.13/EPS-Platform.apk",
-                                                     "size":  39974900,
-                                                     "sha256":  "dd836c73b9bdebbd7aaa05ce724c1e57775efedd5037798a5cb3599c750e6238"
+                                                     "url":  "https://github.com/EPS-DZ-PROF/eps-updates/releases/download/v3.0.14/EPS-Platform.apk",
+                                                     "size":  40003572,
+                                                     "sha256":  "5365cc0c6f33f33989d43558549fa44ba4fe85b82696add8c985fa3e99166e73"
                                                  }
                                  }
                },
